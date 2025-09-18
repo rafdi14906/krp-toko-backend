@@ -1,0 +1,4 @@
+Produksi:
+1. User pilih item yang ingin dibuat
+2. Item membaca biaya produksi dari master ItemOverhead
+3. Saat selesai produksi, biaya tersebut disimpan di ManufacturingOverhead

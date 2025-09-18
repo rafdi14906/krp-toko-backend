@@ -1,0 +1,1 @@
+select i.name, ibs.id batch_id, ibs.batch_number, itrx.transaction_date, itrx.type, itrx.quantity, ibs.cost_per_unit, itrx.ref_type, itrx.ref_id from inventory_transactions itrx join item_batches ibs on ibs.id = itrx.item_batch_id join items i on i.id = ibs.item_id;
